@@ -3343,3 +3343,86 @@
 2026-12-05 15:13:34,923 [ERROR] arXiv error for Structural geology: RetryError[<Future at 0x710ae21441d0 state=finished raised HTTPError>]
 2026-12-05 15:13:44,115 [ERROR] arXiv error for GIS application: RetryError[<Future at 0x710ad8fa54d0 state=finished raised HTTPError>]
 2026-12-05 15:14:25,713 [ERROR] DALL-E 3 Gorsel Uretim Hatasi: Error code: 400 - The model 'dall-e-3' does not exist.
+2026-12-09 19:57:02,135 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:02,163 [ERROR] Reddit HTTP Error 404: <?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<updated>2026-12-09T19:57:02Z</updated>
+<id>https://rss.reddit.com/</id>
+<link rel="self" href="https://rss.reddit.com
+2026-12-09 19:57:06,276 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:06,333 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:10,363 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:10,363 [ERROR] Reddit error for geology: RetryError[<Future at 0x70e96f597b50 state=finished raised HTTPError>]
+2026-12-09 19:57:10,412 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:10,413 [ERROR] Perplexity error for domains ['eartharxiv.org', 'earthchem.org', 'wovodat.org', 'dataspace.copernicus.eu', 'strabospot.org', 'pds.nasa.gov']: RetryError[<Future at 0x70e96f70c550 state=finished raised HTTPError>]
+2026-12-09 19:57:11,452 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:12,499 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:14,634 [ERROR] RSS error for https://earthworks-jobs.com/rss.xml: RetryError[<Future at 0x70e96f5561d0 state=finished raised ConnectionError>]
+2026-12-09 19:57:15,559 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:16,581 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:19,641 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:19,641 [ERROR] Reddit error for geoscience: RetryError[<Future at 0x70e96f54dc90 state=finished raised HTTPError>]
+2026-12-09 19:57:20,657 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:20,657 [ERROR] Perplexity error for domains ['nature.com', 'science.org', 'pubs.geoscienceworld.org', 'sciencedirect.com', 'agupubs.onlinelibrary.wiley.com']: RetryError[<Future at 0x70e96f540a50 state=finished raised HTTPError>]
+2026-12-09 19:57:20,729 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:22,749 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:24,834 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:26,830 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:28,922 [ERROR] Reddit HTTP Error 429: 
+2026-12-09 19:57:28,922 [ERROR] Reddit error for remotesensing: RetryError[<Future at 0x70e96f70cb50 state=finished raised HTTPError>]
+2026-12-09 19:57:30,912 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:30,912 [ERROR] Perplexity error for domains ['eos.org', 'phys.org', 'earthobservatory.nasa.gov', 'geoscientist.online', 'theconversation.com', 'esa.int', 'space.com']: RetryError[<Future at 0x70e96f555710 state=finished raised HTTPError>]
+2026-12-09 19:57:33,016 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:37,005 [ERROR] arXiv error for Volcanology: RetryError[<Future at 0x70e96f554610 state=finished raised HTTPError>]
+2026-12-09 19:57:37,126 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:41,211 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:41,212 [ERROR] Perplexity error for domains ['dergipark.org.tr', 'dergi.mta.gov.tr', 'tubitak.gov.tr']: RetryError[<Future at 0x70e96f577310 state=finished raised HTTPError>]
+2026-12-09 19:57:43,302 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:46,511 [ERROR] arXiv error for Seafloor mapping: RetryError[<Future at 0x70e96f5a9910 state=finished raised HTTPError>]
+2026-12-09 19:57:47,392 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:51,474 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:51,475 [ERROR] Perplexity error for domains ['findaphd.com', 'www2.daad.de', 'daad.de', 'careers.cern', 'whoi.edu', 'lpi.usra.edu', 'earthscope.org', 'jobs.esa.int', 'fulbright.org.tr', 'jeanmonnet.org.tr']: RetryError[<Future at 0x70e96f5cd390 state=finished raised HTTPError>]
+2026-12-09 19:57:53,549 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:57:55,981 [ERROR] arXiv error for Geospatial data science: RetryError[<Future at 0x70e96f53b290 state=finished raised HTTPError>]
+2026-12-09 19:57:57,637 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:01,761 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:01,761 [ERROR] Perplexity error for domains ['studyinjapan.go.jp', 'erasmus-plus.ec.europa.eu']: RetryError[<Future at 0x70e96f5950d0 state=finished raised HTTPError>]
+2026-12-09 19:58:03,850 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:05,534 [ERROR] arXiv error for Satellite imagery analysis: RetryError[<Future at 0x70e96f5dfad0 state=finished raised HTTPError>]
+2026-12-09 19:58:07,950 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:12,038 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:12,038 [ERROR] Perplexity error for domains ['geolsoc.org.uk', 'sedimentologists.org', 'geosociety.org', 'seg.org', 'networkyes.org']: RetryError[<Future at 0x70e96f554510 state=finished raised HTTPError>]
+2026-12-09 19:58:14,116 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:14,915 [ERROR] arXiv error for Geochronology: RetryError[<Future at 0x70e96f53b810 state=finished raised HTTPError>]
+2026-12-09 19:58:18,199 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:22,324 [ERROR] Perplexity API HTTP Error 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+2026-12-09 19:58:22,325 [ERROR] Perplexity error for domains ['earthworks-jobs.com', 'jobs.egu.eu', 'finda-job.agu.org', 'nature.com', 'researchgate.net']: RetryError[<Future at 0x70e96f588550 state=finished raised HTTPError>]
+2026-12-09 19:58:24,332 [ERROR] arXiv error for Fluvial sedimentology: RetryError[<Future at 0x70e96f5ddd50 state=finished raised HTTPError>]
+2026-12-09 19:58:33,678 [ERROR] arXiv error for Marine geosciences: RetryError[<Future at 0x70e96f70ef50 state=finished raised HTTPError>]
+2026-12-09 19:58:43,120 [ERROR] arXiv error for Structural geology: RetryError[<Future at 0x70e96f5e4a50 state=finished raised HTTPError>]
+2026-12-09 19:58:52,549 [ERROR] arXiv error for GIS application: RetryError[<Future at 0x70e96f555d50 state=finished raised HTTPError>]
+2026-12-09 19:59:25,570 [ERROR] DALL-E 3 Gorsel Uretim Hatasi: Error code: 400 - The model 'dall-e-3' does not exist.
